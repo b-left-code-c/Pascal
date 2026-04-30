@@ -22,10 +22,10 @@ Exemple pour N = 5 :
 
 ## Utilisation
 
-Le programme demande à l'utilisateur d'entrer une taille N comprise entre 0 et 10, puis affiche le triangle de Pascal correspondant.
+Le programme demande à l'utilisateur d'entrer une taille N comprise entre 0 et 20, puis affiche le triangle de Pascal correspondant.
 
 ```
-Entrez la taille du triangle, qui est un nombre entier n et 0 < n <= 10 : 5
+Entrez la taille du triangle, qui est un nombre entier n et 0 < n <= 20 : 5
 1
 1    1
 1    2    1
@@ -41,7 +41,7 @@ gcc -Wall -Wextra -pedantic -std=c11 main.c -o pascal
 
 ## Contraintes
 
-- La taille N doit être un entier compris entre 0 et 10.
+- La taille N doit être un entier compris entre 0 et 20.
 - Une saisie invalide ou une taille supérieure à 10 ou inférieure ou égale à 0 provoque l'arrêt du programme avec un message d'erreur.
 
 ## A propos
